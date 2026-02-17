@@ -1,0 +1,8 @@
+# PID, Priority, Arrival, Duration, Claim
+Test-PIP-LOW,   10,  0.0,  1.0,  1 0 0
+Test-PIP-LOW,  5,  0.5,  2.0,  1 0 0
+Test-PIP-HIGH,  90,  2,  2.0,  1 0 0
+Test-HOLDER,    40,  5.0,  5.0,  0 1 0
+Test-GREEDY,    40,  5.2,  1.0,  1 2 1
+Test-DEADLOCK-A, 30,  11.0,  2.0,  0 2 0
+Test-DEADLOCK-B, 30,  11.0,  2.0,  0 2 0
